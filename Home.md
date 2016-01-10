@@ -1,7 +1,3 @@
-# vim-as-a-ruby-ide
-
-Plugins asset for rubyists
-
 ## Install
 
   * Install [Vundle](https://github.com/VundleVim/Vundle.vim)
