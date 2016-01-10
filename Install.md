@@ -1,6 +1,6 @@
 * Install [Vundle](https://github.com/VundleVim/Vundle.vim)
 
-* Copy `plugins.vim` to the vim config directory:
+* Clone `plugins.vim` to the vim config directory:
 
     ```
     git clone https://github.com/lucerion/vim-as-a-ruby-ide.git ~/.vim
