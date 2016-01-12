@@ -1,18 +1,24 @@
-* [vim-rooter](https://github.com/airblade/vim-rooter)
+# Explorer
+
 * [nerdtree](https://github.com/scrooloose/nerdtree)
+* [vim-rooter](https://github.com/airblade/vim-rooter)
+* [tagbar](https://github.com/majutsushi/tagbar)
+
+# Search/grep
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
 * [ack.vim](https://github.com/mileszs/ack.vim)
-* [tagbar](https://github.com/majutsushi/tagbar)
+
+# Syntax checker
 * [syntastic](https://github.com/scrooloose/syntastic)
+
+# Autocompletion
 * [AutoComplPop](http://www.vim.org/scripts/script.php?script_id=1879)
+
+# Snippets
 * [vim-snipmate](https://github.com/garbas/vim-snipmate)
 * [vim-snippets](https://github.com/honza/vim-snippets)
-* [vim-commentary](https://github.com/tpope/vim-commentary)
-* [delimitMate](https://github.com/Raimondi/delimitMate)
-* [vim-pasta](https://github.com/sickill/vim-pasta)
-* [vim-endwise](https://github.com/tpope/vim-endwise)
-* [splitjoin.vim](https://github.com/AndrewRadev/splitjoin.vim)
-* [vim-change-hash-syntax](https://github.com/ck3g/vim-change-hash-syntax)
+
+# Ruby
 * [vim-ruby](https://github.com/vim-ruby/vim-ruby)
 * [vim-rails](https://github.com/tpope/vim-rails)
 * [vim-rake](https://github.com/tpope/vim-rake)
@@ -21,6 +27,8 @@
 * [vim-rbenv](https://github.com/tpope/vim-rbenv)
 * [vim-test](https://github.com/janko-m/vim-test)
 * [vim-rubocop](https://github.com/ngmy/vim-rubocop)
+
+# Additional syntaxes and languages
 * [vim-javascript](https://github.com/pangloss/vim-javascript)
 * [vim-coffee-script](https://github.com/kchmck/vim-coffee-script)
 * [vim-less](https://github.com/groenewege/vim-less)
@@ -29,12 +37,24 @@
 * [emmet-vim](https://github.com/mattn/emmet-vim)
 * [MatchTag](https://github.com/gregsexton/MatchTag)
 * [html5.vim](https://github.com/othree/html5.vim)
+
+# Git
 * [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
 * [vim-fugitive](https://github.com/tpope/vim-fugitive)
 * [committia.vim](https://github.com/rhysd/committia.vim)
 * [vim-extradite](https://github.com/int3/vim-extradite)
+
+# Tools
+* [vim-commentary](https://github.com/tpope/vim-commentary)
+* [delimitMate](https://github.com/Raimondi/delimitMate)
+* [vim-pasta](https://github.com/sickill/vim-pasta)
+* [vim-endwise](https://github.com/tpope/vim-endwise)
+* [splitjoin.vim](https://github.com/AndrewRadev/splitjoin.vim)
+* [vim-change-hash-syntax](https://github.com/ck3g/vim-change-hash-syntax)
 * [vim-trailing-whitespace](https://github.com/bronson/vim-trailing-whitespace)
 * [vim-signature](https://github.com/kshenoy/vim-signature)
-* [vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)
 * [tabline.vim](https://github.com/mkitt/tabline.vim)
 * [file-line](https://github.com/bogado/file-line)
+
+# Refactoring tools
+* [vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)
