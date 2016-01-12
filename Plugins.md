@@ -1,6 +1,5 @@
 ## Explorer
 * [nerdtree](https://github.com/scrooloose/nerdtree)
-* [vim-rooter](https://github.com/airblade/vim-rooter)
 * [tagbar](https://github.com/majutsushi/tagbar)
 
 ## Search/grep
@@ -44,6 +43,7 @@
 * [vim-extradite](https://github.com/int3/vim-extradite)
 
 ## Tools
+* [vim-rooter](https://github.com/airblade/vim-rooter)
 * [vim-commentary](https://github.com/tpope/vim-commentary)
 * [delimitMate](https://github.com/Raimondi/delimitMate)
 * [vim-pasta](https://github.com/sickill/vim-pasta)
