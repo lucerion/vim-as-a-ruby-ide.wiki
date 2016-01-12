@@ -1,5 +1,5 @@
 * Go to the vim config directory
-  
+
     ```
     cd ~/.vim/bundle/vim-as-a-ruby-ide
     ```
