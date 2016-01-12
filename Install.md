@@ -3,9 +3,9 @@
 * Clone `plugins.vim` to the vim config directory:
 
     ```
-    git clone https://github.com/lucerion/vim-as-a-ruby-ide.git ~/.vim
+    git clone https://github.com/lucerion/vim-as-a-ruby-ide.git ~/.vim/bundle/vim-as-a-ruby-ide
     ```
 
-* Add `source ~/.vim/plugins.vim` line between `call vundle#begin()` and `call vundle#end()`
+* Add `source ~/.vim/bundle/vim-as-a-ruby-ide/plugins.vim` line between `call vundle#begin()` and `call vundle#end()`
 
 * Run `:BundleInstall` command
