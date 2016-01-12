@@ -1,4 +1,3 @@
-* [Vundle.vim](https://github.com/VundleVim/Vundle.vim)
 * [vim-rooter](https://github.com/airblade/vim-rooter)
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
