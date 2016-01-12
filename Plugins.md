@@ -1,24 +1,24 @@
-# Explorer
+## Explorer
 
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 * [vim-rooter](https://github.com/airblade/vim-rooter)
 * [tagbar](https://github.com/majutsushi/tagbar)
 
-# Search/grep
+## Search/grep
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
 * [ack.vim](https://github.com/mileszs/ack.vim)
 
-# Syntax checker
+## Syntax checker
 * [syntastic](https://github.com/scrooloose/syntastic)
 
-# Autocompletion
+## Autocompletion
 * [AutoComplPop](http://www.vim.org/scripts/script.php?script_id=1879)
 
-# Snippets
+## Snippets
 * [vim-snipmate](https://github.com/garbas/vim-snipmate)
 * [vim-snippets](https://github.com/honza/vim-snippets)
 
-# Ruby
+## Ruby
 * [vim-ruby](https://github.com/vim-ruby/vim-ruby)
 * [vim-rails](https://github.com/tpope/vim-rails)
 * [vim-rake](https://github.com/tpope/vim-rake)
@@ -28,7 +28,7 @@
 * [vim-test](https://github.com/janko-m/vim-test)
 * [vim-rubocop](https://github.com/ngmy/vim-rubocop)
 
-# Additional syntaxes and languages
+## Additional syntaxes and languages
 * [vim-javascript](https://github.com/pangloss/vim-javascript)
 * [vim-coffee-script](https://github.com/kchmck/vim-coffee-script)
 * [vim-less](https://github.com/groenewege/vim-less)
@@ -38,13 +38,13 @@
 * [MatchTag](https://github.com/gregsexton/MatchTag)
 * [html5.vim](https://github.com/othree/html5.vim)
 
-# Git
+## Git
 * [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
 * [vim-fugitive](https://github.com/tpope/vim-fugitive)
 * [committia.vim](https://github.com/rhysd/committia.vim)
 * [vim-extradite](https://github.com/int3/vim-extradite)
 
-# Tools
+## Tools
 * [vim-commentary](https://github.com/tpope/vim-commentary)
 * [delimitMate](https://github.com/Raimondi/delimitMate)
 * [vim-pasta](https://github.com/sickill/vim-pasta)
@@ -56,5 +56,5 @@
 * [tabline.vim](https://github.com/mkitt/tabline.vim)
 * [file-line](https://github.com/bogado/file-line)
 
-# Refactoring tools
+## Refactoring tools
 * [vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)
