@@ -8,4 +8,4 @@
 
 * Add `source ~/.vim/bundle/vim-as-a-ruby-ide/plugins.vim` line between `call vundle#begin()` and `call vundle#end()`
 
-* Run `:BundleInstall` command
+* Run `:PluginInstall` command
