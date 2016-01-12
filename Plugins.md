@@ -1,5 +1,4 @@
 ## Explorer
-
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 * [vim-rooter](https://github.com/airblade/vim-rooter)
 * [tagbar](https://github.com/majutsushi/tagbar)
