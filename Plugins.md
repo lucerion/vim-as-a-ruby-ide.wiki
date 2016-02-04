@@ -23,8 +23,10 @@
 * [vim-bundler](https://github.com/tpope/vim-bundler)
 * [vim-rvm](https://github.com/tpope/vim-rvm)
 * [vim-rbenv](https://github.com/tpope/vim-rbenv)
-* [vim-test](https://github.com/janko-m/vim-test)
 * [vim-rubocop](https://github.com/ngmy/vim-rubocop)
+
+## Tests
+* [vim-test](https://github.com/janko-m/vim-test)
 
 ## Additional syntaxes and languages
 * [vim-javascript](https://github.com/pangloss/vim-javascript)
