@@ -2,9 +2,13 @@
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 * [tagbar](https://github.com/majutsushi/tagbar)
 
-## Search/grep
+## Find/grep
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
 * [ack.vim](https://github.com/mileszs/ack.vim)
+
+## Search/replace
+* [vim-swoop](https://github.com/pelodelfuego/vim-swoop)
+* [vim-over](https://github.com/osyo-manga/vim-over)
 
 ## Syntax checker
 * [syntastic](https://github.com/scrooloose/syntastic)
@@ -61,5 +65,3 @@
 * [vim-ruby-refactoring](https://github.com/ecomba/vim-ruby-refactoring)
 * [NrrwRgn](https://github.com/chrisbra/NrrwRgn)
 * [vim-extract](https://github.com/lucerion/vim-extract)
-* [vim-swoop](https://github.com/pelodelfuego/vim-swoop)
-* [vim-over](https://github.com/osyo-manga/vim-over)
