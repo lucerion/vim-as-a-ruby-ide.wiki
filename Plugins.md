@@ -1,12 +1,16 @@
 ## Explorer
 * [nerdtree](https://github.com/scrooloose/nerdtree)
+
+## File outline
 * [tagbar](https://github.com/majutsushi/tagbar)
 
-## Find/grep
+## Fuzzy search
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
+
+## Find/grep
 * [ack.vim](https://github.com/mileszs/ack.vim)
 
-## Search/replace
+## Find and replace
 * [vim-swoop](https://github.com/pelodelfuego/vim-swoop)
 * [vim-over](https://github.com/osyo-manga/vim-over)
 
