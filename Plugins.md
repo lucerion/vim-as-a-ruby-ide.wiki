@@ -7,7 +7,7 @@
 ## Fuzzy search
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
 
-## Find/grep
+## Find / grep
 * [ack.vim](https://github.com/mileszs/ack.vim)
 
 ## Find and replace
