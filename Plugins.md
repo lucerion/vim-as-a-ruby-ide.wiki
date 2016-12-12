@@ -1,7 +1,7 @@
-## Explorer
+## File explorer
 * [nerdtree](https://github.com/scrooloose/nerdtree)
 
-## File outline
+## Class outline viewer
 * [tagbar](https://github.com/majutsushi/tagbar)
 
 ## Fuzzy search
@@ -21,6 +21,7 @@
 ## Autocompletion
 * [AutoComplPop](http://www.vim.org/scripts/script.php?script_id=1879)
 * [cmdline-completion](http://www.vim.org/scripts/script.php?script_id=3531)
+* [vim-endwise](https://github.com/tpope/vim-endwise)
 
 ## Snippets
 * [vim-snipmate](https://github.com/garbas/vim-snipmate)
@@ -38,7 +39,7 @@
 ## Tests
 * [vim-test](https://github.com/janko-m/vim-test)
 
-## Additional syntaxes and languages
+## Additional syntaxes and markup/programming languages
 * [vim-javascript](https://github.com/pangloss/vim-javascript)
 * [vim-coffee-script](https://github.com/kchmck/vim-coffee-script)
 * [vim-less](https://github.com/groenewege/vim-less)
@@ -54,12 +55,11 @@
 * [committia.vim](https://github.com/rhysd/committia.vim)
 * [vim-extradite](https://github.com/int3/vim-extradite)
 
-## Tools
+## Other
 * [vim-rooter](https://github.com/airblade/vim-rooter)
 * [caw.vim](https://github.com/tyru/caw.vim)
 * [delimitMate](https://github.com/Raimondi/delimitMate)
 * [vim-pasta](https://github.com/sickill/vim-pasta)
-* [vim-endwise](https://github.com/tpope/vim-endwise)
 * [splitjoin.vim](https://github.com/AndrewRadev/splitjoin.vim)
 * [vim-change-hash-syntax](https://github.com/ck3g/vim-change-hash-syntax)
 * [vim-trailing-whitespace](https://github.com/bronson/vim-trailing-whitespace)
