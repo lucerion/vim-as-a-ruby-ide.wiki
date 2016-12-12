@@ -7,10 +7,11 @@
 ## Fuzzy search
 * [ctrlp.vim](https://github.com/ctrlpvim/ctrlp.vim)
 
-## Find / grep
+## Grep
 * [ack.vim](https://github.com/mileszs/ack.vim)
 
 ## Find and replace
+* [far.vim](https://github.com/brooth/far.vim/issues)
 * [vim-swoop](https://github.com/pelodelfuego/vim-swoop)
 * [vim-over](https://github.com/osyo-manga/vim-over)
 
@@ -19,6 +20,7 @@
 
 ## Autocompletion
 * [AutoComplPop](http://www.vim.org/scripts/script.php?script_id=1879)
+* [cmdline-completion](http://www.vim.org/scripts/script.php?script_id=3531)
 
 ## Snippets
 * [vim-snipmate](https://github.com/garbas/vim-snipmate)
@@ -54,7 +56,7 @@
 
 ## Tools
 * [vim-rooter](https://github.com/airblade/vim-rooter)
-* [vim-commentary](https://github.com/tpope/vim-commentary)
+* [caw.vim](https://github.com/tyru/caw.vim)
 * [delimitMate](https://github.com/Raimondi/delimitMate)
 * [vim-pasta](https://github.com/sickill/vim-pasta)
 * [vim-endwise](https://github.com/tpope/vim-endwise)
