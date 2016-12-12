@@ -11,7 +11,7 @@
 * [ack.vim](https://github.com/mileszs/ack.vim)
 
 ## Find and replace
-* [far.vim](https://github.com/brooth/far.vim/issues)
+* [far.vim](https://github.com/brooth/far.vim)
 * [vim-swoop](https://github.com/pelodelfuego/vim-swoop)
 * [vim-over](https://github.com/osyo-manga/vim-over)
 
