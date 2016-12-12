@@ -65,6 +65,7 @@
 * [vim-trailing-whitespace](https://github.com/bronson/vim-trailing-whitespace)
 * [vim-signature](https://github.com/kshenoy/vim-signature)
 * [tabline.vim](https://github.com/mkitt/tabline.vim)
+* [vim-searchindex](https://github.com/google/vim-searchindex)
 * [file-line](https://github.com/bogado/file-line)
 
 ## Refactoring tools
