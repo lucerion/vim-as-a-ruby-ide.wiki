@@ -19,7 +19,7 @@
 * [syntastic](https://github.com/scrooloose/syntastic)
 
 ## Autocompletion
-* [AutoComplPop](http://www.vim.org/scripts/script.php?script_id=1879)
+* [vim-autocomplpop](https://github.com/othree/vim-autocomplpop)
 * [cmdline-completion](http://www.vim.org/scripts/script.php?script_id=3531)
 * [vim-endwise](https://github.com/tpope/vim-endwise)
 
