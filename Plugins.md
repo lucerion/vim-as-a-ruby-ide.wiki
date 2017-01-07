@@ -28,7 +28,6 @@
 * [vim-snippets](https://github.com/honza/vim-snippets)
 
 ## Ruby
-* [vim-ruby](https://github.com/vim-ruby/vim-ruby)
 * [vim-rails](https://github.com/tpope/vim-rails)
 * [vim-rake](https://github.com/tpope/vim-rake)
 * [vim-bundler](https://github.com/tpope/vim-bundler)
@@ -40,14 +39,9 @@
 * [vim-test](https://github.com/janko-m/vim-test)
 
 ## Additional syntaxes and markup/programming languages
-* [vim-javascript](https://github.com/pangloss/vim-javascript)
-* [vim-coffee-script](https://github.com/kchmck/vim-coffee-script)
-* [vim-less](https://github.com/groenewege/vim-less)
-* [vim-slim](https://github.com/slim-template/vim-slim)
-* [vim-haml](https://github.com/tpope/vim-haml)
+* [vim-polyglot](https://github.com/sheerun/vim-polyglot)
 * [emmet-vim](https://github.com/mattn/emmet-vim)
 * [MatchTag](https://github.com/gregsexton/MatchTag)
-* [html5.vim](https://github.com/othree/html5.vim)
 
 ## Git
 * [vim-gitgutter](https://github.com/airblade/vim-gitgutter)
